@@ -1,0 +1,18 @@
+'Log files:
+C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend\.npm-cache\_logs\2026-03-13T13_37_42_302Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: codineb-frontend@1.0.0
+Found: react@undefined
+node_modules/react
+  react@"^18.2.0" from the root project
+
+Could not resolve dependency:
+peer react@"^16.8 || ^17.0 || ^18.0 || ^19.0" from @formspree/react@3.0.0
+node_modules/@formspree/react
+  @formspree/react@"^3.0.0" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.

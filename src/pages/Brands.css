@@ -1,0 +1,69 @@
+.brands-page { padding-top: 0; }
+
+.brands-hero {
+  background: linear-gradient(180deg, var(--bg2) 0%, var(--bg) 100%);
+  padding: 48px 0 36px;
+  border-bottom: 1px solid var(--border2);
+  margin-bottom: 32px;
+}
+.brands-hero h1 { font-size: clamp(26px, 5vw, 38px); margin-bottom: 12px; }
+.brands-hero p { color: var(--text2); font-size: 14px; max-width: 440px; line-height: 1.6; }
+
+.brands-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.brand-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius2);
+  transition: var(--transition);
+}
+.brand-item:hover { border-color: var(--border); transform: translateX(4px); }
+
+.brand-logo-box {
+  width: 60px;
+  height: 60px;
+  background: var(--bg3);
+  border: 1px solid var(--border2);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.brand-logo-img{
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 18px rgba(0,0,0,0.35));
+}
+
+.brand-letter {
+  font-family: 'Syne', sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--blue2);
+}
+
+.brand-info h3 { font-size: 15px; margin-bottom: 5px; }
+.brand-info p { font-size: 13px; color: var(--text2); line-height: 1.5; }
+
+.brands-cta {
+  background: var(--bg2);
+  border: 1px solid var(--border2);
+  border-radius: 20px;
+  padding: 32px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.brands-cta h3 { font-size: 20px; color: var(--blue3); margin-bottom: 8px; }
+.brands-cta p { color: var(--text2); font-size: 14px; margin-bottom: 20px; }

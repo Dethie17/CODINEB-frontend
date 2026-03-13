@@ -1,0 +1,95 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.9.0
+2 info using node@v24.14.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend\.npmrc
+5 silly config load:file:C:\Users\Niack\.npmrc
+6 silly config load:file:C:\Users\Niack\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--legacy-peer-deps"
+9 verbose logfile logs-max:10 dir:C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend\.npm-cache\_logs\2026-03-13T13_43_07_735Z-
+10 verbose logfile C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend\.npm-cache\_logs\2026-03-13T13_43_07_735Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:2348810240 maxSize:587202560 maxEntrySize:293601280
+13 silly idealTree buildDeps
+14 silly fetch manifest @formspree/react@^3.0.0
+15 silly packumentCache full:https://registry.npmjs.org/@formspree%2freact cache-miss
+16 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+17 http fetch GET https://registry.npmjs.org/@formspree%2freact attempt 1 failed with EACCES
+18 http fetch GET https://registry.npmjs.org/@formspree%2freact attempt 2 failed with EACCES
+19 http fetch GET https://registry.npmjs.org/@formspree%2freact attempt 3 failed with EACCES
+20 http fetch GET 200 https://registry.npmjs.org/@formspree%2freact 70714ms (cache stale)
+21 silly packumentCache full:https://registry.npmjs.org/@formspree%2freact set size:89156 disposed:false
+22 silly placeDep ROOT @formspree/react@3.0.0 OK for: codineb-frontend@1.0.0 want: ^3.0.0
+23 silly fetch manifest @formspree/core@^4.0.0
+24 silly packumentCache full:https://registry.npmjs.org/@formspree%2fcore cache-miss
+25 silly fetch manifest @stripe/react-stripe-js@^3.1.1
+26 silly packumentCache full:https://registry.npmjs.org/@stripe%2freact-stripe-js cache-miss
+27 silly fetch manifest @stripe/stripe-js@^5.7.0
+28 silly packumentCache full:https://registry.npmjs.org/@stripe%2fstripe-js cache-miss
+29 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 1 failed with EACCES
+30 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 1 failed with EACCES
+31 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 1 failed with EACCES
+32 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 2 failed with EACCES
+33 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 2 failed with EACCES
+34 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 2 failed with EACCES
+35 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 3 failed with EACCES
+36 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 3 failed with EACCES
+37 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 3 failed with EACCES
+38 silly fetch manifest @formspree/core@^4.0.0
+39 silly packumentCache full:https://registry.npmjs.org/@formspree%2fcore cache-miss
+40 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 1 failed with EACCES
+41 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 2 failed with EACCES
+42 http fetch GET https://registry.npmjs.org/@formspree%2fcore attempt 3 failed with EACCES
+43 silly fetch manifest @stripe/react-stripe-js@^3.1.1
+44 silly packumentCache full:https://registry.npmjs.org/@stripe%2freact-stripe-js cache-miss
+45 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 1 failed with EACCES
+46 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 2 failed with EACCES
+47 http fetch GET https://registry.npmjs.org/@stripe%2freact-stripe-js attempt 3 failed with EACCES
+48 silly fetch manifest @stripe/stripe-js@^5.7.0
+49 silly packumentCache full:https://registry.npmjs.org/@stripe%2fstripe-js cache-miss
+50 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 1 failed with EACCES
+51 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 2 failed with EACCES
+52 http fetch GET https://registry.npmjs.org/@stripe%2fstripe-js attempt 3 failed with EACCES
+53 silly placeDep node_modules/@formspree/react @formspree/core@ OK for: @formspree/react@3.0.0 want: ^4.0.0
+54 silly placeDep node_modules/@formspree/react @stripe/react-stripe-js@ OK for: @formspree/react@3.0.0 want: ^3.1.1
+55 silly placeDep node_modules/@formspree/react @stripe/stripe-js@ OK for: @formspree/react@3.0.0 want: ^5.7.0
+56 verbose type system
+57 verbose stack FetchError: request to https://registry.npmjs.org/@formspree%2fcore failed, reason: 
+57 verbose stack     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+57 verbose stack     at ClientRequest.emit (node:events:508:28)
+57 verbose stack     at emitErrorEvent (node:_http_client:108:11)
+57 verbose stack     at _destroy (node:_http_client:963:9)
+57 verbose stack     at onSocketNT (node:_http_client:983:5)
+57 verbose stack     at process.processTicksAndRejections (node:internal/process/task_queues:91:21)
+58 error code EACCES
+59 error errno EACCES
+60 error FetchError: request to https://registry.npmjs.org/@formspree%2fcore failed, reason: 
+60 error     at ClientRequest.<anonymous> (C:\Program Files\nodejs\node_modules\npm\node_modules\minipass-fetch\lib\index.js:130:14)
+60 error     at ClientRequest.emit (node:events:508:28)
+60 error     at emitErrorEvent (node:_http_client:108:11)
+60 error     at _destroy (node:_http_client:963:9)
+60 error     at onSocketNT (node:_http_client:983:5)
+60 error     at process.processTicksAndRejections (node:internal/process/task_queues:91:21) {
+60 error   code: 'EACCES',
+60 error   errno: 'EACCES',
+60 error   type: 'system',
+60 error   requiredBy: 'node_modules/@formspree/react'
+60 error }
+61 error
+61 error The operation was rejected by your operating system.
+61 error It's possible that the file was already in use (by a text editor or antivirus),
+61 error or that you lack permissions to access it.
+61 error
+61 error If you believe this might be a permissions issue, please double-check the
+61 error permissions of the file and its containing directories, or try running
+61 error the command again as root/Administrator.
+62 silly unfinished npm timer reify 1773409389610
+63 silly unfinished npm timer reify:loadTrees 1773409389616
+64 verbose cwd C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend
+65 verbose os Windows_NT 10.0.19045
+66 verbose node v24.14.0
+67 verbose npm  v11.9.0
+68 verbose exit 1
+69 verbose code 1
+70 error A complete log of this run can be found in: C:\Users\Niack\OneDrive\Bureau\CODINEB\frontend\.npm-cache\_logs\2026-03-13T13_43_07_735Z-debug-0.log

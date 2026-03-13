@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.419d4fec.css",
+    "main.js": "/static/js/main.3d56e032.js",
+    "static/media/codineb-logo.svg": "/static/media/codineb-logo.43d0ae45f84413869744c13273a1e5a7.svg",
+    "index.html": "/index.html",
+    "main.419d4fec.css.map": "/static/css/main.419d4fec.css.map",
+    "main.3d56e032.js.map": "/static/js/main.3d56e032.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.419d4fec.css",
+    "static/js/main.3d56e032.js"
+  ]
+}
